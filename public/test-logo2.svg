@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 140">
+  <g>
+    <g transform="translate(0,0)">
+      <!-- Logomark: icon paths -->
+      <path d="M30 70 L55 20 L80 70 L55 120 Z" fill="#6366f1"/>
+      <path d="M55 35 L70 60 L55 85 L40 60 Z" fill="white"/>
+      <circle cx="55" cy="60" r="8" fill="#6366f1"/>
+    </g>
+    <g transform="translate(110,0)">
+      <!-- Text paths (outlined) -->
+      <path d="M0 45 L15 45 L25 85 L35 45 L50 45 L30 105 L20 105 Z" fill="white"/>
+      <path d="M55 45 L90 45 L90 57 L70 57 L70 70 L88 70 L88 82 L70 82 L70 93 L92 93 L92 105 L55 105 Z" fill="white"/>
+      <path d="M100 45 L115 45 L128 80 L141 45 L156 45 L156 105 L143 105 L143 65 L130 100 L126 100 L113 65 L113 105 L100 105 Z" fill="white"/>
+      <path d="M165 45 L200 45 L200 57 L180 57 L180 70 L198 70 L198 82 L180 82 L180 93 L202 93 L202 105 L165 105 Z" fill="white"/>
+    </g>
+  </g>
+</svg>
